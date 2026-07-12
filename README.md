@@ -1,3 +1,13 @@
+# Python Auto Video Editor
+
+## Screenshots
+
+### Main Interface
+![Main Interface](Screenshot%20(201).png)
+
+### Video Processing
+![Video Processing](Screenshot%20(202).png)
+
 Auto Video Editor
 This program edits your videos for you automatically.
 You give it a video. It finds the boring, silent, or dead parts and cuts
