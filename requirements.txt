@@ -1,0 +1,5 @@
+tqdm
+webrtcvad-wheels
+opencv-python
+numpy
+customtkinter
